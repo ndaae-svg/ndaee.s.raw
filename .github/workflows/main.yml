@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syananda Videografi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #00b4d8, #90e0ef, #ffffff);
+      color: #003049;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #009688;
+      color: white;
+    }
+
+    header img {
+      width: 180px;
+      margin-bottom: 10px;
+    }
+
+    .slider {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      overflow: hidden;
+      transition: all 0.5s;
+    }
+
+    .slide {
+      display: none;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .slide.active {
+      display: block;
+    }
+
+    .slide img {
+      width: 200px;
+      border-radius: 10px;
+      margin: 10px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    button {
+      background: #00796b;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #004d40;
+    }
+
+    input, select, textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    h2 {
+      color: #00796b;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      text-align: left;
+      margin: 10px auto;
+      width: 80%;
+      color: #333;
+    }
+
+    .rules {
+      text-align: left;
+      margin: 20px auto;
+      width: 80%;
+      background: #e0f7fa;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    a.whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      background: #25D366;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a.whatsapp:hover {
+      background: #128C7E;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo5.jpg" alt="Logo Syananda Audio">
+    <h1>Syananda Videografi</h1>
+    <p>📸 Momen berharga Anda, kami abadikan dengan profesional</p>
+  </header>
+
+  <div class="slider">
+    <!-- SLIDE 1 -->
+    <div class="slide active">
+      <h2>Pilih Paket Videografi</h2>
+      <p>Kami menyediakan tiga pilihan paket sesuai kebutuhan Anda.</p>
+      <div>
+        <img src="foto1.jpg" alt="Paket Biasa">
+        <h3>Paket Biasa</h3>
+        <p>Paket standar dengan hasil video berkualitas HD dan editing dasar.</p>
+      </div>
+      <div>
+        <img src="foto2.jpg" alt="Paket Premium">
+        <h3>Paket Premium</h3>
+        <p>Hasil video Full HD dengan cinematic style dan highlight moment.</p>
+      </div>
+      <div>
+        <img src="foto3.jpg" alt="Paket VIP">
+        <h3>Paket VIP</h3>
+        <p>Video cinematic profesional, drone, dan editing premium.</p>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide">
+      <h2>Formulir Pendaftaran</h2>
+      <form>
+        <input type="text" placeholder="Nama Lengkap" required><br>
+        <input type="date" required><br>
+        <input type="text" placeholder="Tempat Acara" required><br>
+        <input type="text" placeholder="Nomor Telepon / WhatsApp" required><br>
+        <select required>
+          <option value="">Pilih Paket</option>
+          <option value="Biasa">Videografi Biasa</option>
+          <option value="Premium">Videografi Premium</option>
+          <option value="VIP">Videografi VIP</option>
+        </select><br>
+        <textarea rows="3" placeholder="Catatan Tambahan (opsional)"></textarea>
+      </form>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide">
+      <h2>Pembayaran</h2>
+      <p>Pilih metode pembayaran sesuai kenyamanan Anda:</p>
+      <ul>
+        <li>🏦 Bank BCA</li>
+        <li>🏦 Bank BRI</li>
+        <li>🏦 Bank BNI</li>
+        <li>💸 OVO / DANA / GoPay</li>
+        <li>💰 Pembayaran Tunai</li>
+      </ul>
+      <img src="foto4.jpg" alt="Contoh Foto Pembayaran">
+      <div class="rules">
+        <strong>Peraturan Pembayaran:</strong>
+        <ul>
+          <li>DP minimal 30% dari total biaya.</li>
+          <li>Pelunasan maksimal H-1 sebelum acara.</li>
+          <li>Bukti transfer wajib dikirim via WhatsApp.</li>
+          <li>DP tidak dapat dikembalikan jika pembatalan sepihak.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide">
+      <h2>Konfirmasi Pembayaran</h2>
+      <p>Setelah melakukan pembayaran, silakan konfirmasi melalui WhatsApp kami:</p>
+      <a class="whatsapp" href="https://wa.me/6285730389557" target="_blank">💬 Hubungi Kami di WhatsApp</a>
+      <div class="rules">
+        <p><strong>Catatan:</strong> Harap kirim bukti pembayaran dan detail paket yang Anda pilih untuk verifikasi.</p>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button id="prev">⬅️ Sebelumnya</button>
+      <button id="next">Selanjutnya ➡️</button>
+    </div>
+  </div>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    const next = document.getElementById('next');
+    const prev = document.getElementById('prev');
+    let index = 0;
+
+    function showSlide(i) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[i].classList.add('active');
+    }
+
+    next.addEventListener('click', () => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    });
+
+    prev.addEventListener('click', () => {
+      index = (index - 1 + slides.length) % slides.length;
+      showSlide(index);
+    });
+  </script>
+</body>
+</html>
